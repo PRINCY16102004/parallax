@@ -1,0 +1,490 @@
+<html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="./style.css">
+
+    <style>
+.parallax {
+  /* The image used */
+  background-image: url("https://assets.wfcdn.com/im/98054897/compr-r85/2489/248975264/%22+Leh+Ladakh+%22+by+Rnmitra.jpg");
+
+  /* Set a specific height */
+  min-height: 500px; 
+
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:brown;
+}
+
+li {
+  float: right;
+}
+
+li a {
+  display: block;
+  color:white;
+  text-align: center;
+  padding: 15px 20px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color:black;
+}
+header{
+  position: sticky;
+  top: 0;
+  z-index: 1;
+
+}
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background-color: white;
+}
+
+h1 {
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+.card img {
+  width: 50px;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  color: #5a2a2a;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+.para2{
+  color:rgb(153, 22, 48)
+}
+.text-overlay {
+      position: absolute;
+      top: 20px;  /* Distance from top of image */
+      right: 10px; /* Distance from left of image */
+      color:rgb(151, 17, 44);
+     
+      padding: 5px 10px;
+      font-size: 18px;
+      border-radius: 4px;
+    }
+.h3{
+  color: rgb(150, 18, 44);
+}
+
+.flip-card {
+  background-color: transparent;
+  width: 300px;
+  height: 300px;
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.flip-card-front {
+  background-color: #bbb;
+  color: black;
+}
+
+.flip-card-back {
+  background-color: #2980b9;
+  color: white;
+  transform: rotateY(180deg);
+}
+.button{
+  cursor: pointer;
+  color: rgb(152, 22, 48);
+  
+}
+.para4{
+display: flex;
+justify-content: space-between;
+gap: 30px;
+flex-wrap: wrap;
+}
+.para7{
+  cursor: pointer;
+  text-shadow: rgb(126, 14, 36);
+  gap:3px;
+  display: flex;
+  justify-content: center;
+
+
+}
+.para8{
+  gap: 10px;
+  border-radius: 3px;
+}
+.para9{
+  gap:10px;
+  border-radius: 3px;
+}
+.para10{
+  background-color: white;
+}
+.para3{
+  color: rgb(153, 19, 45);
+}
+
+
+</style>
+</style>
+</head>
+<body>
+
+<header>
+<div class="navbar">
+  <ul type="none">
+  <li><a class="active" href="#home">Home</a></li>
+  <li><a href="#to-do list">To-Do List</a></li>
+  <li><a href="#video">Video</a></li>
+  <li><a href="#Top Locations">Top locations</a></li>
+  <li><a href="#Hotels">Hotels</a></li>
+  <li><a href="#Stay in touch">Stay in Touch</a></li>
+</ul>
+</div>
+</header>
+
+
+<p></p>
+
+
+<div class="parallax">
+<img height="900px" width="1500px" src="https://media.cntraveler.com/photos/598339c9b7a86962e8e27c5d/master/pass/Paris_GettyImages-601763009.jpg">
+
+
+  <section id="to-do list">
+ <h1 class="para2">Check Your To-Do List</h1>
+ 
+
+  <h6>Preparing For A Road Trip Checklist</h6>
+  <div class="card-container">
+    <div class="card">
+      <img width="350px" src="https://static.vecteezy.com/system/resources/previews/046/399/690/non_2x/visa-icon-design-free-vector.jpg" alt="Visa Icon">
+      <h4>Visa/Papers</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elitquisque tempus ac eget diam et laoreet phasellus.</p>
+    </div>
+    <div class="card">
+      <img width="350px" src="https://www.pngmart.com/files/23/Hotel-Icon-PNG-Clipart.png" alt="Hotel Icon">
+      <h4>Hotel Booking</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elitquisque tempus ac eget diam et laoreet phasellus.</p>
+    </div>
+    <div class="card">
+      <img width="350px" src="https://tse1.mm.bing.net/th/id/OIP.TOqQflWrh4EeVIOlxrWFDQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Luxury Icon">
+      <h4>Luxury</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elitquisque tempus ac eget diam et laoreet phasellus.</p>
+    </div>
+  </div>
+<br><br>
+  <div class="card-container">
+    <div class="card">
+      <img width="350px" src="https://cdn.pixabay.com/photo/2017/03/29/04/09/shopping-icon-2184065_1280.png" alt="shopping Icon">
+      <h4>Shopping</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elitquisque tempus ac eget diam et laoreet phasellus.</p>
+    </div>
+    <div class="card">
+      <img width="350px" src="https://cdn2.vectorstock.com/i/1000x1000/46/41/tennis-court-field-game-sport-icon-vector-10254641.jpg" alt=" sport Icon">
+      <h4>Sport</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elitquisque tempus ac eget diam et laoreet phasellus.</p>
+    </div>
+    <div class="card">
+      <img width="350px" src="https://cdn-icons-png.flaticon.com/512/10086/10086359.png" alt="support Icon">
+      <h4>Support</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elitquisque tempus ac eget diam et laoreet phasellus.</p>
+    </div>
+
+  </div>
+  </div>
+</section>
+  <br><br>
+
+  <!--banner-->
+  
+  <section id="video">
+    
+
+  
+  <h3 class="para3">All Journeys have secret destinations of which the Traveler is unaware.</h3>
+ <video autoplay loop muted>
+        <source src="https://media.istockphoto.com/id/1277578153/video/world-tourism-animation-with-airplane-flying-in-monuments-and-earth-planet.mp4?s=mp4-640x640-is&k=20&c=3Km4EBbPv_Y0-0izNeFUCBzN_-XM1mh4grTtonJ_05Q=">
+        </video>
+    
+      </div>
+</section>
+</div>
+</div>
+
+<!--top locations-->
+<section id="Top Locations">
+   <h1 class="para2">Top Locations</h1>
+ 
+
+  <h5>Every Day Is A Journey, And The Journey Itself Is Home.</h5>
+  <div class="para4">
+<div class=" card-container">
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.JAl6U-M8tx2xIKA68PaTogHaE8?w=900&h=600&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Avatar" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <h1>London</h1> 
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci tenetur dolorum corrupti amet, voluptas minus alias placeat aut dolor expedita obcaecati eligendi sed repudiandae culpa fugit? Voluptatibus unde odio illo!</p> 
+      <div class="button">
+      <Button type="button" value="submit">Explore Now</Button></div>
+    </div>
+  </div>
+  </div>
+  <br>
+  
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.v7wj8gXfTb5gV9sjOzHwQgHaE8?w=1920&h=1280&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Avatar" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <h1>New York</h1> 
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci tenetur dolorum corrupti amet, voluptas minus alias placeat aut dolor expedita obcaecati eligendi sed repudiandae culpa fugit? Voluptatibus unde odio illo!</p> 
+      <div class="button">
+      <Button type="button" value="submit">Explore Now</Button></div>
+    </div>
+  </div>
+  </div>
+  
+  <br>
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.F6gTI-YwBcjMJgarjyybvwHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Avatar" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <h1>Paris</h1> 
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci tenetur dolorum corrupti amet, voluptas minus alias placeat aut dolor expedita obcaecati eligendi sed repudiandae culpa fugit? Voluptatibus unde odio illo!</p> 
+      <div class="button">
+      <Button type="button" value="submit">Explore Now</Button></div>
+    </div>
+  </div>
+  </div>
+  <br>
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://th.bing.com/th/id/R.5c788080b50e84d4142efc2f77a73c22?rik=FhIz%2bl1%2bAISH9Q&riu=http%3a%2f%2fhdqwalls.com%2fwallpapers%2fhong-kong-city-view-buildings-light-night-im.jpg&ehk=pHXSJQyff%2bce3OYBDvyOtco2eH%2f7aQGYFW5djsDzz4I%3d&risl=&pid=ImgRaw&r=0" alt="Avatar" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <h1>Hong Kong</h1> 
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci tenetur dolorum corrupti amet, voluptas minus alias placeat aut dolor expedita obcaecati eligendi sed repudiandae culpa fugit? Voluptatibus unde odio illo!</p> 
+      <div class="button">
+      <Button type="button" value="submit">Explore Now</Button></div>
+    </div>
+  </div>
+  <br>
+</div>
+</div>
+</section>
+<br><br><br>
+
+<div class="parallax">
+<img height="800px" width="1500px" src="https://lonelyplanetimages.imgix.net/mastheads/75322601.jpg?sharp=10&vib=20&w=1200">
+
+<!--hotels-->
+<section id="Hotels">
+
+  <h1 class="para2">Best Hotels Out There</h1>
+  <h5>The Great Advantage Of A Hotel Is That It Is A Refuge From Home Life</h5>
+<div class="para7">
+  <button type="button" value="submit">ALL</button>
+  <button type="button" value="submit">LONDON</button>
+  <button type="button" value="submit">PARIS</button>
+  <button type="button" value="submit">NEWYORK</button>
+  <button type="button" value="submit">HONG KONG</button>
+ 
+</div>
+<br>
+
+
+
+<div class="para8">
+<img width="300px"height="300px" src="https://2486634c787a971a3554-d983ce57e4c84901daded0f67d5a004f.ssl.cf1.rackcdn.com/florida-hotel-and-conference-center/media/FH-Gallery-1-598b45769980a.jpg">
+<img width="300px" height="300px"src="https://wallpaperaccess.com/full/2690968.jpg">
+<img  width="300px" height="300px"src="https://images.pexels.com/photos/2034335/pexels-photo-2034335.jpeg?cs=srgb&dl=architecture-building-chairs-2034335.jpg&fm=jpg">
+<img width="300px" height="300px" src="https://www.tripsavvy.com/thmb/TM79MFGCpdqvpSV5xxiq45wPnpI=/2121x1414/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-148636425-5a1a724f7d4be800193fd5f3.jpg">
+</div>
+</div>
+</section>
+
+
+<br><br>
+
+<section>
+<div class="para10">
+
+
+
+
+<div class="review-section">
+  <div class="rating-summary">
+    <div class="stars">★★★★★</div>
+    <div class="rating-score">4.5</div>
+    <div class="review-count"><a href="#">47,955 Ladakh Reviews</a></div>
+    <div class="countries">by customers from <strong>65+ countries</strong></div>
+  </div>
+
+  <div class="reviews-container">
+    <h2>People Love Our <span class="highlight">Ladakh</span> Tours</h2>
+    <div class="reviews-slider">
+      <div class="review-card">
+        <p class="reviewer-name">Kunal Singh <span>★ 5</span></p>
+        <p class="review-text">Booked a private car trip of Ladakh including Hanle and had an amazing...</p>
+        <div class="review-images">
+          <img src="https://www.jtgtravel.com/wp-content/uploads/2025/08/4d3n-loop-tour-with-easy-riders-150cc-small-group-5-10-pax.jpg" alt="img1">
+          <img src="https://involvedholidays.com/wp-content/uploads/2022/10/Blog-featured-photo-comp-sept-sml.jpg" alt="img2">
+          <img src="https://thumbs.dreamstime.com/b/hiker-cliff-taking-selfie-top-mountain-sunrise-52428977.jpg" alt="img3">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.GVTDlckezgPaPBOWWV-EyAHaFc?w=1300&h=956&rs=1&pid=ImgDetMain&o=7&rm=3" alt="img4">
+        </div>
+      </div>
+      <div class="review-card">
+        <p class="reviewer-name">Digvijay Thakur <span>★ 5</span></p>
+        <p class="review-text">The Marshal Tenzin Dava and Nawang are very helpful people and were helpful...</p>
+        <div class="review-images">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.Z-HepCe-qEn3roHBCzL-JwHaE8?w=2940&h=1960&rs=1&pid=ImgDetMain&o=7&rm=3" alt="img1">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.MY5hTwtzIk0h5RkmVMP9vgHaE8?w=1470&h=980&rs=1&pid=ImgDetMain&o=7&rm=3" alt="img2">
+          <img src="https://m.jtgtravel.com/img/gyeongju-small-group-photo-tour-max-6-pax-d4615-62782P10-2.jpg" alt="img3">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.po7RBkseP_s-DmLcMptj8wHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="img4">
+        </div>
+      </div>
+      <div class="review-card">
+        <p class="reviewer-name">Digvijay Thakur <span>★ 5</span></p>
+        <p class="review-text">The Marshal Tenzin Dava and Nawang are very helpful people and were helpful...</p>
+        <div class="review-images">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.Z-HepCe-qEn3roHBCzL-JwHaE8?w=2940&h=1960&rs=1&pid=ImgDetMain&o=7&rm=3" alt="img1">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.MY5hTwtzIk0h5RkmVMP9vgHaE8?w=1470&h=980&rs=1&pid=ImgDetMain&o=7&rm=3" alt="img2">
+          <img src="https://m.jtgtravel.com/img/gyeongju-small-group-photo-tour-max-6-pax-d4615-62782P10-2.jpg" alt="img3">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.po7RBkseP_s-DmLcMptj8wHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="img4">
+        </div>
+      </div>
+      <div class="review-card">
+        <p class="reviewer-name">Digvijay Thakur <span>★ 5</span></p>
+        <p class="review-text">The Marshal Tenzin Dava and Nawang are very helpful people and were helpful...</p>
+        <div class="review-images">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.Z-HepCe-qEn3roHBCzL-JwHaE8?w=2940&h=1960&rs=1&pid=ImgDetMain&o=7&rm=3" alt="img1">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.MY5hTwtzIk0h5RkmVMP9vgHaE8?w=1470&h=980&rs=1&pid=ImgDetMain&o=7&rm=3" alt="img2">
+          <img src="https://m.jtgtravel.com/img/gyeongju-small-group-photo-tour-max-6-pax-d4615-62782P10-2.jpg" alt="img3">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.po7RBkseP_s-DmLcMptj8wHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="img4">
+        </div>
+      </div>
+      <!-- Add more review cards as needed -->
+    </div>
+    <button class="nav left">&#8592;</button>
+    <button class="nav right">&#8594;</button>
+  </div>
+</div>
+</div>
+</section>
+
+
+
+
+
+
+<!--footer-->
+
+
+<section id="Stay in touch">
+<div class="para13">
+
+
+  <form>
+    <h1 class="para14">CONTACT US</h1>
+
+    <label for="" id="na"></label>
+    <input type="text" id="na" placeholder="enter your name">
+
+    <br><br>
+    <label for="" id="na"></label>
+    <input type="numbeer"id="na" placeholder="enter you phone no">
+
+    <br><br>
+    <label for="" id="na"></label>
+    <input type="text" id="na" placeholder="enter you email">
+
+    <br><br>
+  
+    <button type="button1" value="submit">Book Now</button>
+    </div>
+  </form>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+ </div>
+</div>
+</div>
+
+
+
+    
+</body>
+</html></html>

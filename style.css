@@ -1,0 +1,116 @@
+
+
+  
+.review-section {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  background: #f9f9f9;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.rating-summary {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.stars {
+  font-size: 30px;
+  color: #4CAF50;
+}
+
+.rating-score {
+  font-size: 48px;
+  font-weight: bold;
+  color: #4CAF50;
+}
+
+.review-count a {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.countries {
+  font-size: 14px;
+  color: #555;
+}
+
+.reviews-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: #e67300;
+}
+
+.reviews-slider {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 10px 0;
+    scroll-behavior: smooth;
+
+}
+
+.review-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  min-width: 280px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+.reviewer-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.review-text {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.review-images img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  margin-right: 5px;
+  border-radius: 4px;
+}
+
+.nav {
+  position: relative;
+  top: -130px;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.left {
+  float: left;
+  margin-left: -10px;
+}
+
+.right {
+  float: right;
+  margin-right: -10px;
+}
+.para13{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 20px 15px;
+
+
+}
+.para14{
+    color: rgb(152, 26, 51);
+}
+   
+    
